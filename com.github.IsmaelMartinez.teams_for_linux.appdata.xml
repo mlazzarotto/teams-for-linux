@@ -14,6 +14,18 @@
   <url type="bugtracker">https://github.com/IsmaelMartinez/teams-for-linux/issues</url>
   <launchable type="desktop-id">com.github.IsmaelMartinez.teams_for_linux.desktop</launchable>
   <releases>
+    <release version="2.35.0" date="2026-12-06">
+      <description>
+        <ul>
+          <li>control: declare the automation contract and generate its reference (#3275)</li>
+          <li>mqtt: make calendar export over MQTT opt-in (#3277)</li>
+          <li>security: refuse IPC from untrusted pages and add a navigation lock (#3274)</li>
+          <li>mqtt: validate commands and published values against the contract (#3276)</li>
+          <li>quit: let Teams pages unload when quitting during a call (#3231)</li>
+          <li>align the apt source file name with teamsforlinux.de (#3177)</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.34.0" date="2026-12-05">
       <description>
         <ul>

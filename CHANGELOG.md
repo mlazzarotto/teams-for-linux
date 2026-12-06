@@ -20,6 +20,10 @@
 
 * align the apt source file name with teamsforlinux.de ([#3177](https://github.com/IsmaelMartinez/teams-for-linux/issues/3177)) ([83cad6e](https://github.com/IsmaelMartinez/teams-for-linux/commit/83cad6e4911084a992a185e5b37d1fe5cb23f25f))
 
+### Thanks
+
+Big thanks to @FingerlessGlov3s, @ymartineau for contributing to this release.
+
 ## [2.34.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.33.1...v2.34.0) (2026-12-05)
 
 
