@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.35.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.34.0...v2.35.0) (2026-12-06)
+
+
+### Features
+
+* **control:** declare the automation contract and generate its reference ([#3275](https://github.com/IsmaelMartinez/teams-for-linux/issues/3275)) ([8a1fe0a](https://github.com/IsmaelMartinez/teams-for-linux/commit/8a1fe0a6709a87f9ba82dc61d69c6a69684122e6))
+* **mqtt:** make calendar export over MQTT opt-in ([#3277](https://github.com/IsmaelMartinez/teams-for-linux/issues/3277)) ([fbf9c69](https://github.com/IsmaelMartinez/teams-for-linux/commit/fbf9c698b17c720439b0172abaa9ac81d65056b3))
+* **security:** refuse IPC from untrusted pages and add a navigation lock ([#3274](https://github.com/IsmaelMartinez/teams-for-linux/issues/3274)) ([055f2e9](https://github.com/IsmaelMartinez/teams-for-linux/commit/055f2e922751ee77749b0b8c81b4d6a50ccb545a))
+
+
+### Bug Fixes
+
+* **mqtt:** validate commands and published values against the contract ([#3276](https://github.com/IsmaelMartinez/teams-for-linux/issues/3276)) ([91a9c32](https://github.com/IsmaelMartinez/teams-for-linux/commit/91a9c32bbeed072db4d9e2fa1fbde699ec945e64))
+* **quit:** let Teams pages unload when quitting during a call ([#3231](https://github.com/IsmaelMartinez/teams-for-linux/issues/3231)) ([a749fc6](https://github.com/IsmaelMartinez/teams-for-linux/commit/a749fc65a3fa62887f2a83fa94d86087764b4078))
+
+
+### Documentation
+
+* align the apt source file name with teamsforlinux.de ([#3177](https://github.com/IsmaelMartinez/teams-for-linux/issues/3177)) ([83cad6e](https://github.com/IsmaelMartinez/teams-for-linux/commit/83cad6e4911084a992a185e5b37d1fe5cb23f25f))
+
 ## [2.34.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.33.1...v2.34.0) (2026-12-05)
 
 
