@@ -449,7 +449,7 @@ If you start Teams for Linux with `--user-data-dir`, put `config.json` in that d
 
 3. On the next sign-in, Chromium opens on the sign-in origin, Bitwarden answers the request, and the assertion returns to Teams. Validated with Bitwarden 2026.11 on Chromium 157 and an Entra work account.
 
-The profile keeps cookies and extension state, and the app's DevTools pipe can reach the extension while the vault is unlocked. Use a dedicated passkey-only profile and lock the vault after signing in. A Chrome Web Store install lives in the profile, so `browserExtensionPath` is only for a side-loaded extension.
+The profile keeps cookies and extension state, and the app's DevTools pipe can reach the extension while the vault is unlocked. Use a dedicated passkey-only profile and lock the vault after signing in. Install only the password-manager extension there: the backend waits until every extension in the profile has started, so an unrelated one can add up to 15 s to each sign-in. A Chrome Web Store install lives in the profile, so `browserExtensionPath` is only for a side-loaded extension.
 
 **Related GitHub Issues:** [Issue #2767](https://github.com/IsmaelMartinez/teams-for-linux/issues/2767), [Issue #2714](https://github.com/IsmaelMartinez/teams-for-linux/issues/2714), [Issue #2624](https://github.com/IsmaelMartinez/teams-for-linux/issues/2624).
 

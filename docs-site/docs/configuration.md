@@ -620,7 +620,7 @@ A passkey stored in Bitwarden, 1Password or another Chromium extension needs a p
 }
 ```
 
-Paths must be absolute; replace `/Users/you` with your home directory (`/home/you` on Linux). A Chrome Web Store install lives in the profile, so `browserExtensionPath` is only needed for a side-loaded extension (for example the Bitwarden `dist-chrome` zip). The profile keeps cookies and extension state, and the app's DevTools pipe can reach the extension while the vault is unlocked. Use a dedicated passkey-only profile, close any browser using it before signing in, and lock the vault when done. Passkeys are still registered in a browser, not through Teams for Linux.
+Paths must be absolute; replace `/Users/you` with your home directory (`/home/you` on Linux). A Chrome Web Store install lives in the profile, so `browserExtensionPath` is only needed for a side-loaded extension (for example the Bitwarden `dist-chrome` zip). The profile keeps cookies and extension state, and the app's DevTools pipe can reach the extension while the vault is unlocked. Use a dedicated passkey-only profile, close any browser using it before signing in, and lock the vault when done. Install only the password-manager extension there: the backend waits until every extension in the profile has started, so an unrelated one can add up to 15 s to each sign-in. Passkeys are still registered in a browser, not through Teams for Linux.
 
 Validated with Bitwarden 2026.11 on Chromium 157 and an Entra work account on macOS.
 
